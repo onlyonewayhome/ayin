@@ -6,23 +6,18 @@ on:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  actions: read
-  contents: read
-  pages: write
-  id-token: write
-
 concurrency:
   group: github-pages
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
 
     steps:
       - name: Checkout
@@ -37,26 +32,39 @@ jobs:
         with:
           path: public
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Wait for the Pages artifact
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-          ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
         run: |
           if [[ -z "$ARTIFACT_ID" ]]; then
-            echo '::error::Upload Ayin returned no artifact ID.'
+            echo '::error::The build job did not provide an artifact ID.'
             exit 1
           fi
 
           url="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages"
-          echo "Checking github-pages artifact $ARTIFACT_ID for run $GITHUB_RUN_ID."
+          echo "Checking github-pages artifact $ARTIFACT_ID for run $GITHUB_RUN_ID, attempt $GITHUB_RUN_ATTEMPT."
           for attempt in {1..10}; do
             if response=$(curl --fail --silent --show-error --max-time 5 \
               -H "Authorization: Bearer $GH_TOKEN" "$url"); then
-              if jq -e --arg id "$ARTIFACT_ID" 'any(.artifacts[];
-                (.id | tostring) == $id and .name == "github-pages" and .expired == false
-              )' <<< "$response" >/dev/null; then
-                echo "Artifact $ARTIFACT_ID visible on check $attempt/10 after ${SECONDS}s."
+              if jq -er --arg id "$ARTIFACT_ID" '.artifacts[]
+                | select((.id | tostring) == $id and .name == "github-pages" and .expired == false)
+                | "Artifact \(.id): \(.size_in_bytes) bytes, created \(.created_at)."
+              ' <<< "$response"; then
+                echo "REST API confirmed artifact $ARTIFACT_ID on check $attempt/10 after ${SECONDS}s."
                 exit 0
               fi
               echo "Check $attempt/10: artifact not visible yet."
