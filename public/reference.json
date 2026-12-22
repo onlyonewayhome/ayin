@@ -1,0 +1,1988 @@
+{
+  "version": "ayin-reference-1.0-draft",
+  "description": "Static editorial adaptations of selected historical RWS themes. Not direct quotations, personalized interpretations, predictions, or a universal consensus.",
+  "sources": {
+    "waite": {
+      "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III",
+      "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+      "role": "Primary historical source; selected themes paraphrased from sections 2–4. Original text is public domain in the United States."
+    },
+    "bunning": {
+      "title": "Joan Bunning — Learning the Tarot, Lesson 11",
+      "url": "https://learntarot.com/less11.htm",
+      "role": "Contextual method: distinguish card meaning from spread position and question."
+    },
+    "greer": {
+      "title": "Mary K. Greer — The Complete Book of Tarot Reversals",
+      "url": "https://www.llewellyn.com/product.php?ean=9781567182859",
+      "role": "Further reading on multiple reversal methods; publisher description consulted, not a card-by-card source."
+    },
+    "pollack": {
+      "title": "Rachel Pollack — Seventy-Eight Degrees of Wisdom",
+      "url": "https://redwheelweiser.com/book/seventy-eight-degrees-of-wisdom-9781578636655/",
+      "role": "Further reading; not a card-by-card source for this dataset."
+    }
+  },
+  "positions": {
+    "Situation": "Underlying circumstances",
+    "Action": "Symbolic nature of proceeding with the contemplated action, not advice",
+    "Outcome": "Potential symbolic implications of proceeding, not a prediction"
+  },
+  "cards": [
+    {
+      "id": 0,
+      "name": "The Fool",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Fool"
+      },
+      "upright": {
+        "general": "Beginnings, freedom, inexperience, folly",
+        "positions": {
+          "Situation": "An unfamiliar chapter with few established constraints and uncertain risks",
+          "Action": "Taking an exploratory step without complete knowledge or preparation",
+          "Outcome": "A fresh experience, with possibilities for discovery as well as imprudence"
+        }
+      },
+      "reversed": {
+        "general": "Carelessness, distraction, lack of engagement",
+        "positions": {
+          "Situation": "An uncertain matter complicated by inattention or vanity",
+          "Action": "Proceeding without sufficient awareness, or drifting rather than choosing",
+          "Outcome": "Missed opportunities or complications arising from neglected details"
+        }
+      },
+      "note": "The beginning and exploration theme is an editorial reading of the imagery; Waite’s divinatory list emphasizes folly and excess."
+    },
+    {
+      "id": 1,
+      "name": "The Magician",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Magician"
+      },
+      "upright": {
+        "general": "Resourcefulness, skill, will, deception as a competing possibility",
+        "positions": {
+          "Situation": "A matter in which tools, ingenuity and personal agency are important",
+          "Action": "Applying ability and intention to shape circumstances, possibly through persuasion",
+          "Outcome": "The realization of an intention through skill, or complications from its misuse"
+        }
+      },
+      "reversed": {
+        "general": "Unease, impaired confidence, disrepute, misapplied skill",
+        "positions": {
+          "Situation": "Ability is present but its application, credibility or composure is uncertain",
+          "Action": "Acting with unsettled judgment, or employing influence without clarity",
+          "Outcome": "An uneven result, wasted capacity or damage to trust"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "The High Priestess",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The High Priestess"
+      },
+      "upright": {
+        "general": "Mystery, discretion, insight, undisclosed knowledge",
+        "positions": {
+          "Situation": "Important information may be latent or not yet accessible",
+          "Action": "Proceeding through observation, intuition or discretion rather than overt force",
+          "Outcome": "A deeper understanding, or a matter whose meaning remains concealed"
+        }
+      },
+      "reversed": {
+        "general": "Impulses, superficial understanding, conceit",
+        "positions": {
+          "Situation": "Strong impressions coexist with an incomplete grasp of the matter",
+          "Action": "Acting on appearances or passionate conviction without deeper inquiry",
+          "Outcome": "Partial insight or misunderstanding shaped by unchecked assumptions"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "The Empress",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Empress"
+      },
+      "upright": {
+        "general": "Growth, creative initiative, abundance, uncertainty",
+        "positions": {
+          "Situation": "A fertile environment for development, although some factors may be obscure",
+          "Action": "Nurturing or bringing something into being through care and initiative",
+          "Outcome": "Growth, productivity or greater capacity to sustain what develops"
+        }
+      },
+      "reversed": {
+        "general": "Clarification, exposure, hesitation",
+        "positions": {
+          "Situation": "A complicated matter becoming clearer, possibly alongside indecision",
+          "Action": "Unravelling what was hidden or moving forward inconsistently",
+          "Outcome": "Greater clarity and recognition, or a result delayed by uncertainty"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "The Emperor",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Emperor"
+      },
+      "upright": {
+        "general": "Structure, authority, stability, realization",
+        "positions": {
+          "Situation": "Established rules, responsibilities or centers of influence shape the matter",
+          "Action": "Organizing resources and exercising authority to make an intention concrete",
+          "Outcome": "A more stable or defined arrangement, with responsibilities established"
+        }
+      },
+      "reversed": {
+        "general": "Obstruction, immaturity, compassion, leniency",
+        "positions": {
+          "Situation": "Authority may be ineffective or softened by generosity and accommodation",
+          "Action": "Exercising power without sufficient maturity, or departing from rigidity through kindness",
+          "Outcome": "A weakened structure, delay, or resolution through greater leniency"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "The Hierophant",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Hierophant"
+      },
+      "upright": {
+        "general": "Tradition, alliance, institutions, guidance, obligation",
+        "positions": {
+          "Situation": "Shared beliefs, conventions or institutional relationships influence the matter",
+          "Action": "Engaging with an established practice, commitment or source of guidance",
+          "Outcome": "A formal affiliation or sustained agreement, perhaps with accompanying constraints"
+        }
+      },
+      "reversed": {
+        "general": "Social accord, accommodation, excessive indulgence",
+        "positions": {
+          "Situation": "Acceptance and social cooperation coexist with potentially weak boundaries",
+          "Action": "Seeking consensus or making concessions, possibly beyond what is sustainable",
+          "Outcome": "Improved rapport or an agreement whose obligations remain loosely defined"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "The Lovers",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Lovers"
+      },
+      "upright": {
+        "general": "Attraction, union, harmony, overcoming trials",
+        "positions": {
+          "Situation": "A significant bond, affinity or alignment of values shapes the matter",
+          "Action": "Entering into or strengthening a relationship or meaningful alignment",
+          "Outcome": "A closer union or shared resolution following a challenge"
+        }
+      },
+      "reversed": {
+        "general": "Frustrated union, poor designs, discord",
+        "positions": {
+          "Situation": "Competing aims or an affinity that is difficult to sustain",
+          "Action": "Proceeding despite misalignment, or committing to an ill-considered arrangement",
+          "Outcome": "A strained connection or difficulty bringing intentions into agreement"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "The Chariot",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Chariot"
+      },
+      "upright": {
+        "general": "Directed momentum, victory, rivalry, presumption",
+        "positions": {
+          "Situation": "Competing forces call for direction; momentum may already be building",
+          "Action": "Driving events toward a chosen objective, with potential for overconfidence",
+          "Outcome": "A decisive advance or triumph accompanied by the tensions of struggle"
+        }
+      },
+      "reversed": {
+        "general": "Conflict, contention, defeat",
+        "positions": {
+          "Situation": "Opposing interests make coordinated progress difficult",
+          "Action": "Pressing forward amid disagreement or without effective command of opposing forces",
+          "Outcome": "A contested or stalled advance, with friction that may remain unresolved"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "Strength",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "Fortitude (Strength VIII)"
+      },
+      "upright": {
+        "general": "Courage, energetic restraint, generosity, accomplishment",
+        "positions": {
+          "Situation": "A challenge in which endurance, composure and strength of character matter",
+          "Action": "Applying persistence and self-command rather than relying on harsh force",
+          "Outcome": "Greater resilience, recognition or mastery of a difficult undertaking"
+        }
+      },
+      "reversed": {
+        "general": "Weakness, domination, discord",
+        "positions": {
+          "Situation": "A strained balance of power or depleted capacity to cope",
+          "Action": "Exerting excessive control, or proceeding without sufficient inner resources",
+          "Outcome": "Diminished confidence, conflict or consequences of misused power"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "The Hermit",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Hermit"
+      },
+      "upright": {
+        "general": "Prudence, solitude, scrutiny, possible concealment",
+        "positions": {
+          "Situation": "A matter requiring careful discernment, with some motives or facts potentially obscured",
+          "Action": "Withdrawing from distraction to investigate independently and cautiously",
+          "Outcome": "Insight gained through reflection, or continued distance from involvement"
+        }
+      },
+      "reversed": {
+        "general": "Fearful caution, secrecy, concealment",
+        "positions": {
+          "Situation": "Uncertainty is compounded by withdrawal or reluctance to disclose information",
+          "Action": "Holding back or taking indirect steps out of anxiety or guardedness",
+          "Outcome": "Prolonged isolation or limited progress while doubts remain unresolved"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "Wheel of Fortune",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "Wheel of Fortune"
+      },
+      "upright": {
+        "general": "Change of fortune, opportunity, cyclical movement",
+        "positions": {
+          "Situation": "Conditions are shifting beyond the individual's complete control",
+          "Action": "Participating in a changing cycle and making use of emerging opportunities",
+          "Outcome": "An alteration in circumstances or favorable turn of events"
+        }
+      },
+      "reversed": {
+        "general": "Increase, excess, superfluity",
+        "positions": {
+          "Situation": "Circumstances may be expanding beyond useful or manageable proportions",
+          "Action": "Taking advantage of growth while risking overextension",
+          "Outcome": "An enlarged result, potentially accompanied by excess or imbalance"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "name": "Justice",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "Justice"
+      },
+      "upright": {
+        "general": "Equity, accountability, impartial judgment",
+        "positions": {
+          "Situation": "Standards, fairness, obligations or consequences are central to the matter",
+          "Action": "Weighing evidence and acting in accordance with an agreed principle",
+          "Outcome": "A reckoning or resolution reflecting the merits and responsibilities involved"
+        }
+      },
+      "reversed": {
+        "general": "Bias, excessive strictness, procedural complications",
+        "positions": {
+          "Situation": "Unequal standards or competing judgments complicate the circumstances",
+          "Action": "Proceeding through a distorted assessment or overly rigid application of rules",
+          "Outcome": "A contested determination, disproportionate consequences or unresolved inequity"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "name": "The Hanged Man",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Hanged Man"
+      },
+      "upright": {
+        "general": "Sacrifice, discernment, suspension, insight",
+        "positions": {
+          "Situation": "Progress is suspended or involves a meaningful surrender of control",
+          "Action": "Accepting a pause or giving up an immediate advantage to gain perspective",
+          "Outcome": "Greater discernment or a change in understanding through patience and sacrifice"
+        }
+      },
+      "reversed": {
+        "general": "Self-interest, collective pressures",
+        "positions": {
+          "Situation": "Personal interests or collective expectations dominate a stalled situation",
+          "Action": "Making concessions for appearance or acting from self-interest rather than reflective sacrifice",
+          "Outcome": "Continued suspension or a result shaped by conformity and competing interests"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "name": "Death",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "Death"
+      },
+      "upright": {
+        "general": "Ending, dissolution, transition",
+        "positions": {
+          "Situation": "A chapter, arrangement or condition is reaching its limit",
+          "Action": "Allowing or initiating a significant ending, with change following from it",
+          "Outcome": "Closure and a changed set of circumstances, not necessarily literal loss"
+        }
+      },
+      "reversed": {
+        "general": "Inertia, stagnation, extinguished hopes",
+        "positions": {
+          "Situation": "A depleted condition persists after its momentum has faded",
+          "Action": "Clinging to an arrangement or proceeding without meaningful renewal",
+          "Outcome": "Prolonged stagnation or an incomplete passage beyond an ending"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "name": "Temperance",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "Temperance"
+      },
+      "upright": {
+        "general": "Moderation, proportion, adaptation, resource management",
+        "positions": {
+          "Situation": "Different needs or resources require reconciliation and measured handling",
+          "Action": "Combining elements gradually, with attention to proportion and accommodation",
+          "Outcome": "A workable balance, integration or more sustainable use of resources"
+        }
+      },
+      "reversed": {
+        "general": "Disunion, incompatible interests, strained affiliation",
+        "positions": {
+          "Situation": "Competing priorities or commitments are difficult to blend",
+          "Action": "Proceeding through poorly coordinated demands or disproportionate effort",
+          "Outcome": "An unstable compromise or continuing tension between incompatible elements"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "name": "The Devil",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Devil"
+      },
+      "upright": {
+        "general": "Compulsion, force, intensity, binding circumstances",
+        "positions": {
+          "Situation": "Powerful attachments or pressures limit freedom of movement",
+          "Action": "Engaging with a forceful desire, obligation or entrenched pattern",
+          "Outcome": "An intensified attachment or outcome constrained by existing dependencies"
+        }
+      },
+      "reversed": {
+        "general": "Weakness, narrowness, blindness to constraint",
+        "positions": {
+          "Situation": "A limiting pattern may persist through diminished agency or lack of insight",
+          "Action": "Proceeding under a poorly examined compulsion or narrow motive",
+          "Outcome": "Continued entanglement or a diminished capacity to act independently"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "name": "The Tower",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Tower"
+      },
+      "upright": {
+        "general": "Upheaval, disruption, exposed instability",
+        "positions": {
+          "Situation": "An arrangement is vulnerable to sudden disturbance or the exposure of a fault",
+          "Action": "Proceeding in a way that challenges or destabilizes an existing structure",
+          "Outcome": "A significant disruption, with prior assumptions or arrangements overturned"
+        }
+      },
+      "reversed": {
+        "general": "Lesser disruption, oppressive constraint",
+        "positions": {
+          "Situation": "Strain is contained or a restrictive structure remains in place",
+          "Action": "Acting within an unstable system, potentially without confronting its foundations",
+          "Outcome": "A partial disturbance or continued pressure rather than full resolution"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "name": "The Star",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Star"
+      },
+      "upright": {
+        "general": "Hope, bright prospects, deprivation as an alternative",
+        "positions": {
+          "Situation": "A vulnerable period in which renewal and hope coexist with uncertainty or loss",
+          "Action": "Investing trust or attention in a possibility that offers renewal",
+          "Outcome": "Renewed optimism or a clearer prospect, though recovery is not assured"
+        }
+      },
+      "reversed": {
+        "general": "Pride, impaired efficacy, frustrated hope",
+        "positions": {
+          "Situation": "A gap between aspirations and the ability to realize them",
+          "Action": "Proceeding with overconfidence or relying on hopes unsupported by present capacity",
+          "Outcome": "Disappointment or a need to reconsider expectations and resources"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "name": "The Moon",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Moon"
+      },
+      "upright": {
+        "general": "Ambiguity, error, fear, concealed influences",
+        "positions": {
+          "Situation": "Facts, impressions and fears are difficult to distinguish",
+          "Action": "Moving through uncertainty, where intuition and misperception may both play roles",
+          "Outcome": "A result that remains ambiguous or brings previously hidden uncertainties into view"
+        }
+      },
+      "reversed": {
+        "general": "Instability, inconsistency, diminished deception",
+        "positions": {
+          "Situation": "Confusion may be less intense, but impressions and conditions remain unsettled",
+          "Action": "Proceeding with partial clarification while uncertainty continues to fluctuate",
+          "Outcome": "A reduction of ambiguity or recurring changes in perception rather than complete certainty"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "name": "The Sun",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Sun"
+      },
+      "upright": {
+        "general": "Happiness, satisfaction, openness",
+        "positions": {
+          "Situation": "Conditions favor visible well-being, enjoyment or uncomplicated understanding",
+          "Action": "Acting openly and with confidence in what is evident",
+          "Outcome": "Greater satisfaction, vitality or a clearly realized benefit"
+        }
+      },
+      "reversed": {
+        "general": "Qualified or diminished happiness",
+        "positions": {
+          "Situation": "Positive qualities are present but less fully experienced or expressed",
+          "Action": "Proceeding toward a benefit that may be modest or accompanied by reservations",
+          "Outcome": "Partial satisfaction or a favorable result short of the fullest expectation"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "name": "Judgement",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The Last Judgment (Judgement XX)"
+      },
+      "upright": {
+        "general": "Renewal, altered circumstances, reckoning",
+        "positions": {
+          "Situation": "A matter reaches a point of reassessment or transition",
+          "Action": "Reviewing what has occurred and responding to a call for change",
+          "Outcome": "A change of status, renewal or conclusion following reassessment"
+        }
+      },
+      "reversed": {
+        "general": "Timidity, deliberation, decision pending or imposed",
+        "positions": {
+          "Situation": "A matter awaits judgment amid hesitation or uncertainty about consequences",
+          "Action": "Deliberating, holding back or proceeding under an unresolved determination",
+          "Outcome": "A delayed renewal, or a decision reached despite lingering hesitation"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "name": "The World",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§3, Major Arcana",
+        "card": "The World"
+      },
+      "upright": {
+        "general": "Completion, achievement, journey, change of place",
+        "positions": {
+          "Situation": "A cycle is nearing fulfillment or widening into a new setting",
+          "Action": "Bringing a process to completion or moving beyond its established boundaries",
+          "Outcome": "Integration, accomplishment or a transition into a broader field of experience"
+        }
+      },
+      "reversed": {
+        "general": "Fixity, stagnation, permanence",
+        "positions": {
+          "Situation": "An established condition persists and movement is restricted",
+          "Action": "Remaining within a settled pattern or attempting completion without further movement",
+          "Outcome": "An extended or incomplete cycle, with continuity rather than transition"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "name": "Ace of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Ace of Wands",
+        "card": "Ace of Wands"
+      },
+      "upright": {
+        "general": "Creative origin, enterprise, germination",
+        "positions": {
+          "Situation": "An initiative is forming and there is energy available for a beginning",
+          "Action": "Giving practical expression to a new impulse or creative idea",
+          "Outcome": "The launch or initial development of an undertaking"
+        }
+      },
+      "reversed": {
+        "general": "Decline, impaired vitality, qualified joy",
+        "positions": {
+          "Situation": "The impetus to begin is weakened or obscured by discouragement",
+          "Action": "Attempting to initiate something with limited energy or faltering enthusiasm",
+          "Outcome": "A stalled beginning or an undertaking that develops less fully than hoped"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "name": "Two of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Two of Wands",
+        "card": "Two of Wands"
+      },
+      "upright": {
+        "general": "Possession, scope, ambition, dissatisfaction amid attainment",
+        "positions": {
+          "Situation": "A position of established resources coexists with a wish to look beyond them",
+          "Action": "Considering expansion or another direction from a settled position",
+          "Outcome": "A broader horizon or a renewed awareness of what existing attainment cannot provide"
+        }
+      },
+      "reversed": {
+        "general": "Surprise, wonder, apprehension",
+        "positions": {
+          "Situation": "An unexpected possibility stirs both interest and unease",
+          "Action": "Responding to an unforeseen development with exploratory but unsettled intent",
+          "Outcome": "A changed perspective or emotional uncertainty after encountering the unexpected"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "name": "Three of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Three of Wands",
+        "card": "Three of Wands"
+      },
+      "upright": {
+        "general": "Enterprise, established effort, cooperation, discovery",
+        "positions": {
+          "Situation": "A venture has foundations and its wider prospects are becoming visible",
+          "Action": "Extending an undertaking through cooperation, exploration or exchange",
+          "Outcome": "Expansion of reach or benefits arising from an established effort"
+        }
+      },
+      "reversed": {
+        "general": "Cessation of adversity, release from toil",
+        "positions": {
+          "Situation": "A difficult phase of an enterprise is easing",
+          "Action": "Continuing as barriers recede or bringing a taxing phase of effort to a close",
+          "Outcome": "Relief from prior difficulties or an opportunity to recover from exertion"
+        }
+      },
+      "reversalNote": "Waite gives the reversed card a potentially favorable meaning, unlike many later reversal systems."
+    },
+    {
+      "id": 25,
+      "name": "Four of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Four of Wands",
+        "card": "Four of Wands"
+      },
+      "upright": {
+        "general": "Haven, concord, celebration, accomplished work",
+        "positions": {
+          "Situation": "A relatively settled and supportive environment or milestone is present",
+          "Action": "Consolidating an achievement or participating in a shared celebration",
+          "Outcome": "Rest, harmony or the establishment of a more welcoming arrangement"
+        }
+      },
+      "reversed": {
+        "general": "Prosperity, continued harmony, embellishment",
+        "positions": {
+          "Situation": "A foundation of well-being or communal support remains available",
+          "Action": "Extending enjoyment or adding to an already established accomplishment",
+          "Outcome": "Continued prosperity or a more enriched and comfortable setting"
+        }
+      },
+      "reversalNote": "Waite retains the upright prosperity theme in reverse."
+    },
+    {
+      "id": 26,
+      "name": "Five of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Five of Wands",
+        "card": "Five of Wands"
+      },
+      "upright": {
+        "general": "Competition, struggle, testing of abilities",
+        "positions": {
+          "Situation": "Multiple forces vie for opportunity or recognition",
+          "Action": "Engaging in competition or testing an approach against resistance",
+          "Outcome": "An outcome shaped by rivalry, practice or the struggle for advantage"
+        }
+      },
+      "reversed": {
+        "general": "Disputes, contradiction, deceptive competition",
+        "positions": {
+          "Situation": "Rivalry has become complicated by disagreement or questionable tactics",
+          "Action": "Proceeding through contested claims or adversarial negotiation",
+          "Outcome": "Unresolved disputes or gains qualified by the manner of the contest"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "name": "Six of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Six of Wands",
+        "card": "Six of Wands"
+      },
+      "upright": {
+        "general": "Recognition, triumph, encouraging news",
+        "positions": {
+          "Situation": "A matter is influenced by expectations of achievement or public recognition",
+          "Action": "Pursuing an undertaking visibly and seeking acknowledgment for its progress",
+          "Outcome": "Recognition, an encouraging announcement or fulfillment of an expectation"
+        }
+      },
+      "reversed": {
+        "general": "Apprehension, delay, disloyalty; deferred fulfillment as a variant",
+        "positions": {
+          "Situation": "Confidence in recognition or support is unsettled",
+          "Action": "Proceeding despite uncertain backing or an anticipated setback",
+          "Outcome": "Delayed acknowledgment or a result complicated by unreliable support"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "name": "Seven of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Seven of Wands",
+        "card": "Seven of Wands"
+      },
+      "upright": {
+        "general": "Defending a position, competition, courage",
+        "positions": {
+          "Situation": "A relatively advantageous position faces challenge or competing claims",
+          "Action": "Maintaining a stance through negotiation, argument or determined defense",
+          "Outcome": "Preservation of an advantage or success obtained through sustained resistance"
+        }
+      },
+      "reversed": {
+        "general": "Perplexity, anxiety, indecision",
+        "positions": {
+          "Situation": "Pressure makes it difficult to decide how to defend a position",
+          "Action": "Responding hesitantly or dispersing effort among competing demands",
+          "Outcome": "An uncertain defense, with advantages weakened by unresolved doubts"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "name": "Eight of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Eight of Wands",
+        "card": "Eight of Wands"
+      },
+      "upright": {
+        "general": "Swift movement, communication, approaching culmination",
+        "positions": {
+          "Situation": "Events or messages are moving rapidly toward a point of arrival",
+          "Action": "Acting promptly or transmitting an intention through an existing momentum",
+          "Outcome": "Accelerated development or news that brings a matter closer to completion"
+        }
+      },
+      "reversed": {
+        "general": "Jealousy, internal dispute, friction",
+        "positions": {
+          "Situation": "Movement is complicated by conflicting interests or agitation",
+          "Action": "Proceeding hastily amid tension or sending messages that may provoke disagreement",
+          "Outcome": "Progress disrupted by quarrels or unsettled reactions"
+        }
+      }
+    },
+    {
+      "id": 30,
+      "name": "Nine of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Nine of Wands",
+        "card": "Nine of Wands"
+      },
+      "upright": {
+        "general": "Resistance, vigilance, postponement",
+        "positions": {
+          "Situation": "An undertaking faces opposition and requires endurance",
+          "Action": "Maintaining readiness and protecting what has already been established",
+          "Outcome": "Survival of a challenge, possibly with delay or continuing vigilance"
+        }
+      },
+      "reversed": {
+        "general": "Adversity, obstacles, depleted defense",
+        "positions": {
+          "Situation": "Repeated barriers are placing strain on the ability to persist",
+          "Action": "Continuing resistance despite limited capacity or difficult conditions",
+          "Outcome": "A prolonged struggle or setback that tests remaining resilience"
+        }
+      }
+    },
+    {
+      "id": 31,
+      "name": "Ten of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Ten of Wands",
+        "card": "Ten of Wands"
+      },
+      "upright": {
+        "general": "Burden, oppressive success, responsibility",
+        "positions": {
+          "Situation": "Accumulated commitments or even gains impose a heavy load",
+          "Action": "Carrying substantial responsibilities toward an intended destination",
+          "Outcome": "Achievement accompanied by strain or an increased burden"
+        }
+      },
+      "reversed": {
+        "general": "Difficulties, intrigue, conflicting demands",
+        "positions": {
+          "Situation": "An already demanding situation is complicated by obstacles or hidden tensions",
+          "Action": "Taking on an undertaking amid conflicting obligations or unreliable arrangements",
+          "Outcome": "Work made harder by complications, with the burden not necessarily resolved"
+        }
+      }
+    },
+    {
+      "id": 32,
+      "name": "Page of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Page of Wands",
+        "card": "Page of Wands"
+      },
+      "upright": {
+        "general": "Announcement, initiative, youthful enthusiasm",
+        "positions": {
+          "Situation": "A message or an emerging impulse invites attention",
+          "Action": "Exploring an initiative or communicating an intention with enthusiasm",
+          "Outcome": "News, preliminary movement or the first sign of a developing undertaking"
+        }
+      },
+      "reversed": {
+        "general": "Unwelcome news, indecision, instability",
+        "positions": {
+          "Situation": "A prospective development is surrounded by uncertain or mixed messages",
+          "Action": "Communicating or initiating without a settled direction",
+          "Outcome": "An uncertain announcement, delay or uneven initial progress"
+        }
+      }
+    },
+    {
+      "id": 33,
+      "name": "Knight of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Knight of Wands",
+        "card": "Knight of Wands"
+      },
+      "upright": {
+        "general": "Departure, change, haste, energetic movement",
+        "positions": {
+          "Situation": "A transition or restless impulse toward movement shapes the matter",
+          "Action": "Moving rapidly into a new environment or phase of activity",
+          "Outcome": "A departure or substantial change, possibly undertaken in haste"
+        }
+      },
+      "reversed": {
+        "general": "Interruption, separation, discord",
+        "positions": {
+          "Situation": "An anticipated movement is complicated by a break or disruption",
+          "Action": "Pressing ahead erratically or withdrawing amid conflicting impulses",
+          "Outcome": "An interrupted transition or division that prevents a smooth passage"
+        }
+      }
+    },
+    {
+      "id": 34,
+      "name": "Queen of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Queen of Wands",
+        "card": "Queen of Wands"
+      },
+      "upright": {
+        "general": "Warmth, magnetism, honorable initiative, enterprise",
+        "positions": {
+          "Situation": "Supportive confidence and active social or practical energy are influential",
+          "Action": "Engaging others through warmth, self-possession and resourceful initiative",
+          "Outcome": "Encouragement, productive cooperation or growth in an undertaking"
+        }
+      },
+      "reversed": {
+        "general": "Practical helpfulness, unexpressed goodwill; jealousy in some contexts",
+        "positions": {
+          "Situation": "Support may be available but its expression or motives can be uneven",
+          "Action": "Offering practical assistance or acting from frustrated enthusiasm and rivalry",
+          "Outcome": "Useful contributions or strained cooperation, depending on how goodwill is expressed"
+        }
+      }
+    },
+    {
+      "id": 35,
+      "name": "King of Wands",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, King of Wands",
+        "card": "King of Wands"
+      },
+      "upright": {
+        "general": "Integrity, spirited leadership, honest initiative",
+        "positions": {
+          "Situation": "A conscientious and energetic influence shapes the undertaking",
+          "Action": "Directing an enterprise through confident leadership and personal integrity",
+          "Outcome": "Progress guided by conviction and responsible initiative"
+        }
+      },
+      "reversed": {
+        "general": "Severe but potentially tolerant authority, strict counsel",
+        "positions": {
+          "Situation": "Leadership remains active but takes a more demanding or austere form",
+          "Action": "Exercising firm standards or acting within strict guidance",
+          "Outcome": "A disciplined result or pressure arising from a demanding authority"
+        }
+      }
+    },
+    {
+      "id": 36,
+      "name": "Ace of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Ace of Cups",
+        "card": "Ace of Cups"
+      },
+      "upright": {
+        "general": "Emotional or spiritual abundance, joy, receptivity",
+        "positions": {
+          "Situation": "A receptive setting offers nourishment, connection or the emergence of feeling",
+          "Action": "Opening oneself to a new emotional or creative experience",
+          "Outcome": "A beginning marked by satisfaction, emotional renewal or a deepened connection"
+        }
+      },
+      "reversed": {
+        "general": "Insincerity, instability, change of feeling",
+        "positions": {
+          "Situation": "An apparently welcoming situation has fluctuating or uncertain emotional foundations",
+          "Action": "Engaging despite inconsistent feelings or uncertain sincerity",
+          "Outcome": "A change of emotional circumstances or a connection that remains unsettled"
+        }
+      }
+    },
+    {
+      "id": 37,
+      "name": "Two of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Two of Cups (upright); §4, additional reversed meaning",
+        "card": "Two of Cups"
+      },
+      "upright": {
+        "general": "Mutual affinity, affection, union",
+        "positions": {
+          "Situation": "A reciprocal bond or shared interest is central to the matter",
+          "Action": "Entering into an exchange or partnership grounded in mutual recognition",
+          "Outcome": "A closer association or agreement through shared feeling"
+        }
+      },
+      "reversed": {
+        "general": "Passion in Waite's additional list; imbalance or frustrated reciprocity is an adaptation",
+        "positions": {
+          "Situation": "A bond is emotionally charged, and reciprocity may be uncertain",
+          "Action": "Proceeding through strong attraction or emotionally uneven engagement",
+          "Outcome": "An intensified association, possibly with mismatched expectations"
+        }
+      },
+      "reversalNote": "Waite gives no distinct reversal in §2; §4 lists passion. The reciprocity theme is an editorial contextual extension, not an explicit historical reversed meaning."
+    },
+    {
+      "id": 38,
+      "name": "Three of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Three of Cups",
+        "card": "Three of Cups"
+      },
+      "upright": {
+        "general": "Celebration, shared fulfillment, consolation",
+        "positions": {
+          "Situation": "A collective achievement or supportive companionship surrounds the matter",
+          "Action": "Participating in shared enjoyment or bringing an undertaking to a communal conclusion",
+          "Outcome": "A satisfying culmination, reconciliation or occasion for celebration"
+        }
+      },
+      "reversed": {
+        "general": "Completion, dispatch, excessive enjoyment",
+        "positions": {
+          "Situation": "A shared occasion approaches its end or pleasure risks becoming excessive",
+          "Action": "Bringing a social undertaking to a close or pursuing enjoyment beyond proportion",
+          "Outcome": "A completed celebration or a result qualified by overindulgence"
+        }
+      }
+    },
+    {
+      "id": 39,
+      "name": "Four of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Four of Cups",
+        "card": "Four of Cups"
+      },
+      "upright": {
+        "general": "Weariness, dissatisfaction, unrecognized offers",
+        "positions": {
+          "Situation": "An available possibility coexists with a lack of interest or satisfaction",
+          "Action": "Proceeding reflectively or disengaging from an offer that seems unappealing",
+          "Outcome": "Continued dissatisfaction or an opportunity whose value remains unrecognized"
+        }
+      },
+      "reversed": {
+        "general": "Novelty, renewed learning, new relationships",
+        "positions": {
+          "Situation": "A previously static situation is opening to new impressions",
+          "Action": "Reengaging with an opportunity or unfamiliar source of interest",
+          "Outcome": "Fresh connections or renewed receptivity after a period of dissatisfaction"
+        }
+      }
+    },
+    {
+      "id": 40,
+      "name": "Five of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Five of Cups",
+        "card": "Five of Cups"
+      },
+      "upright": {
+        "general": "Loss, disappointment, something remaining",
+        "positions": {
+          "Situation": "A setback draws attention away from surviving resources or relationships",
+          "Action": "Responding to disappointment while negotiating what remains available",
+          "Outcome": "A less-than-expected result with some foundations intact"
+        }
+      },
+      "reversed": {
+        "general": "News, return, kinship, dubious projects",
+        "positions": {
+          "Situation": "Old connections or proposals may return after a setback",
+          "Action": "Revisiting a relationship or plan with attention to the sincerity of its premises",
+          "Outcome": "Renewed contact or a return to prior arrangements, possibly with unreliable expectations"
+        }
+      }
+    },
+    {
+      "id": 41,
+      "name": "Six of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Six of Cups",
+        "card": "Six of Cups"
+      },
+      "upright": {
+        "general": "Memory, former happiness, past connections",
+        "positions": {
+          "Situation": "Earlier experiences or familiar associations influence the present",
+          "Action": "Revisiting a past connection or drawing upon earlier experiences",
+          "Outcome": "A familiar source of comfort or a renewed link to something once known"
+        }
+      },
+      "reversed": {
+        "general": "Future, renewal, forthcoming developments",
+        "positions": {
+          "Situation": "Attention is beginning to shift from the past toward a new phase",
+          "Action": "Engaging with emerging circumstances rather than relying exclusively on memory",
+          "Outcome": "Renewal or an experience that opens a different chapter"
+        }
+      }
+    },
+    {
+      "id": 42,
+      "name": "Seven of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Seven of Cups",
+        "card": "Seven of Cups"
+      },
+      "upright": {
+        "general": "Imagination, varied possibilities, insubstantial visions",
+        "positions": {
+          "Situation": "Numerous appealing impressions exist without firm evidence of their realization",
+          "Action": "Exploring possibilities or pursuing an imagined prospect",
+          "Outcome": "An abundance of options or a result that remains more aspirational than concrete"
+        }
+      },
+      "reversed": {
+        "general": "Resolve, desire, determined plans",
+        "positions": {
+          "Situation": "A field of possibilities is narrowing into more deliberate intention",
+          "Action": "Selecting a specific project and directing effort toward its realization",
+          "Outcome": "A defined course of action or a firmer commitment to a chosen prospect"
+        }
+      }
+    },
+    {
+      "id": 43,
+      "name": "Eight of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Eight of Cups",
+        "card": "Eight of Cups"
+      },
+      "upright": {
+        "general": "Departure, decline of importance, relinquishment",
+        "positions": {
+          "Situation": "Something formerly valued is losing its hold or significance",
+          "Action": "Leaving an undertaking or turning away from a diminishing source of fulfillment",
+          "Outcome": "A passage beyond an existing commitment, with its former importance reduced"
+        }
+      },
+      "reversed": {
+        "general": "Joy, festivities, satisfaction",
+        "positions": {
+          "Situation": "An occasion of enjoyment or restored satisfaction is available",
+          "Action": "Participating in an experience of renewed pleasure or fulfillment",
+          "Outcome": "A celebratory or emotionally satisfying development rather than necessary departure"
+        }
+      },
+      "reversalNote": "Waite gives the reversed card a potentially favorable meaning, unlike many later reversal systems."
+    },
+    {
+      "id": 44,
+      "name": "Nine of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Nine of Cups",
+        "card": "Nine of Cups"
+      },
+      "upright": {
+        "general": "Contentment, satisfaction, attained advantage",
+        "positions": {
+          "Situation": "A matter is shaped by enjoyment or the attainment of desired conditions",
+          "Action": "Pursuing or savoring an experience expected to satisfy a personal desire",
+          "Outcome": "A degree of fulfillment, comfort or gratification"
+        }
+      },
+      "reversed": {
+        "general": "Sincerity, freedom, loyalty; imperfections as a variant",
+        "positions": {
+          "Situation": "Satisfaction is being evaluated against authenticity or overlooked defects",
+          "Action": "Acting on personal wishes while confronting limitations or questions of sincerity",
+          "Outcome": "A qualified satisfaction, or a favorable degree of freedom with imperfections acknowledged"
+        }
+      }
+    },
+    {
+      "id": 45,
+      "name": "Ten of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Ten of Cups",
+        "card": "Ten of Cups"
+      },
+      "upright": {
+        "general": "Shared contentment, love, friendship, belonging",
+        "positions": {
+          "Situation": "A sense of emotional belonging or collective well-being underlies the matter",
+          "Action": "Participating in or strengthening a supportive common life",
+          "Outcome": "Shared satisfaction or a more settled sense of belonging"
+        }
+      },
+      "reversed": {
+        "general": "False contentment, indignation, conflict",
+        "positions": {
+          "Situation": "Visible harmony may conceal tensions or dissatisfaction",
+          "Action": "Proceeding in an arrangement whose apparent unity is not fully shared",
+          "Outcome": "A disruption of collective contentment or exposure of unresolved tensions"
+        }
+      }
+    },
+    {
+      "id": 46,
+      "name": "Page of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Page of Cups",
+        "card": "Page of Cups"
+      },
+      "upright": {
+        "general": "Reflective message, imagination, willingness to help",
+        "positions": {
+          "Situation": "An emerging feeling, idea or message invites reflection",
+          "Action": "Approaching an undertaking with curiosity, imaginative receptivity or helpful intent",
+          "Outcome": "A message, new insight or preliminary development in a connection"
+        }
+      },
+      "reversed": {
+        "general": "Attachment, allure, deception, artifice",
+        "positions": {
+          "Situation": "A tempting impression or attachment may not be as it appears",
+          "Action": "Responding to allure or communicating feelings whose foundations are uncertain",
+          "Outcome": "Emotional entanglement or an impression that requires further examination"
+        }
+      }
+    },
+    {
+      "id": 47,
+      "name": "Knight of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Knight of Cups",
+        "card": "Knight of Cups"
+      },
+      "upright": {
+        "general": "Invitation, approach, proposal, imaginative pursuit",
+        "positions": {
+          "Situation": "An offer, advance or gentle movement toward connection is present",
+          "Action": "Approaching through an invitation, proposal or expression of feeling",
+          "Outcome": "An encounter or opening created through a purposeful approach"
+        }
+      },
+      "reversed": {
+        "general": "Artifice, duplicity, misleading proposals",
+        "positions": {
+          "Situation": "An attractive offer may conceal conflicting motives or uncertain terms",
+          "Action": "Proceeding through indirect persuasion or relying on a proposal whose reliability is unclear",
+          "Outcome": "A misleading or unresolved arrangement, possibly with disappointed expectations"
+        }
+      }
+    },
+    {
+      "id": 48,
+      "name": "Queen of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Queen of Cups",
+        "card": "Queen of Cups"
+      },
+      "upright": {
+        "general": "Loving intelligence, vision, devotion, wisdom",
+        "positions": {
+          "Situation": "Sensitive understanding and caring attention are influential",
+          "Action": "Responding with imaginative insight, empathy or committed service",
+          "Outcome": "A deeper connection, emotional understanding or supportive resolution"
+        }
+      },
+      "reversed": {
+        "general": "Variable accounts: goodness or untrustworthiness, uncertain devotion",
+        "positions": {
+          "Situation": "Feelings and appearances of care may not provide a clear measure of reliability",
+          "Action": "Acting through devotion while emotional trust or motives remain uncertain",
+          "Outcome": "A result dependent on the reliability of care and emotional judgment"
+        }
+      }
+    },
+    {
+      "id": 49,
+      "name": "King of Cups",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, King of Cups",
+        "card": "King of Cups"
+      },
+      "upright": {
+        "general": "Responsible judgment, creative intelligence, helpfulness",
+        "positions": {
+          "Situation": "Composed, competent or considerate authority influences the circumstances",
+          "Action": "Applying thoughtful judgment and emotional composure in a responsible role",
+          "Outcome": "A constructive resolution supported by maturity or capable service"
+        }
+      },
+      "reversed": {
+        "general": "Double-dealing, injustice, exploitation",
+        "positions": {
+          "Situation": "A position of influence may be undermined by unfairness or unreliable intentions",
+          "Action": "Using emotional or institutional influence without accountability",
+          "Outcome": "A breach of confidence or a result compromised by inequitable handling"
+        }
+      }
+    },
+    {
+      "id": 50,
+      "name": "Ace of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Ace of Swords",
+        "card": "Ace of Swords"
+      },
+      "upright": {
+        "general": "Forceful clarity, triumph, decisive power",
+        "positions": {
+          "Situation": "A strong decisive influence or sharply defined issue dominates the matter",
+          "Action": "Making a clear determination or applying force to resolve a contested issue",
+          "Outcome": "A decisive breakthrough or a result amplified by the strength of the intervention"
+        }
+      },
+      "reversed": {
+        "general": "Destructive consequences of force; increase as a variant",
+        "positions": {
+          "Situation": "A powerful impulse exists but its consequences may be disproportionate",
+          "Action": "Proceeding through a forceful or poorly bounded intervention",
+          "Outcome": "A result intensified beyond its intended scope, possibly with harmful consequences"
+        }
+      }
+    },
+    {
+      "id": 51,
+      "name": "Two of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Two of Swords",
+        "card": "Two of Swords"
+      },
+      "upright": {
+        "general": "Equipoise, armed truce, qualified concord",
+        "positions": {
+          "Situation": "Opposing considerations are held in a precarious balance",
+          "Action": "Preserving a truce or weighing alternatives without immediate resolution",
+          "Outcome": "A maintained equilibrium or provisional agreement rather than final settlement"
+        }
+      },
+      "reversed": {
+        "general": "Duplicity, false appearances, disloyalty",
+        "positions": {
+          "Situation": "An apparent balance is complicated by unreliable information or commitments",
+          "Action": "Proceeding on an agreement or understanding whose sincerity is uncertain",
+          "Outcome": "A compromised truce or exposure of discrepancies between competing positions"
+        }
+      }
+    },
+    {
+      "id": 52,
+      "name": "Three of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Three of Swords",
+        "card": "Three of Swords"
+      },
+      "upright": {
+        "general": "Separation, rupture, sorrow, delay",
+        "positions": {
+          "Situation": "A painful division or interruption affects the matter",
+          "Action": "Engaging with a separation or taking a step that may intensify a division",
+          "Outcome": "Distance, disappointment or a clearly felt break in an existing condition"
+        }
+      },
+      "reversed": {
+        "general": "Error, distraction, disorder",
+        "positions": {
+          "Situation": "The effects of a division are compounded by confusion or scattered attention",
+          "Action": "Responding to hurt through unsettled or poorly coordinated judgment",
+          "Outcome": "Lingering confusion or difficulty resolving the consequences of separation"
+        }
+      }
+    },
+    {
+      "id": 53,
+      "name": "Four of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Four of Swords",
+        "card": "Four of Swords"
+      },
+      "upright": {
+        "general": "Retreat, repose, solitude, watchfulness",
+        "positions": {
+          "Situation": "A pause or withdrawal creates space apart from active conflict",
+          "Action": "Temporarily stepping back to conserve energy or reflect",
+          "Outcome": "Rest, distance or suspended activity before further development"
+        }
+      },
+      "reversed": {
+        "general": "Precaution, careful administration, economy",
+        "positions": {
+          "Situation": "The matter calls for measured management after or during a period of retreat",
+          "Action": "Proceeding through careful allocation of resources and cautious planning",
+          "Outcome": "A more orderly or conservatively managed condition, possibly with limited expansion"
+        }
+      }
+    },
+    {
+      "id": 54,
+      "name": "Five of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Five of Swords",
+        "card": "Five of Swords"
+      },
+      "upright": {
+        "general": "Dishonor, loss, defeat, costly triumph",
+        "positions": {
+          "Situation": "A conflict has produced unequal advantages or damage",
+          "Action": "Pressing for advantage in a contest where relationships or dignity may suffer",
+          "Outcome": "A victory of questionable worth, defeat or a damaged association"
+        }
+      },
+      "reversed": {
+        "general": "Continuing loss, closure of conflict, mourning",
+        "positions": {
+          "Situation": "The consequences of a damaging contest remain present",
+          "Action": "Engaging with the aftermath of conflict rather than a clear reversal of its harm",
+          "Outcome": "A lingering cost or formal ending to a contentious episode"
+        }
+      }
+    },
+    {
+      "id": 55,
+      "name": "Six of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Six of Swords",
+        "card": "Six of Swords"
+      },
+      "upright": {
+        "general": "Passage, transition, expedient, manageable journey",
+        "positions": {
+          "Situation": "A route away from an existing condition is available",
+          "Action": "Making a practical transition or using an intermediary means of passage",
+          "Outcome": "Movement into another setting or a workable relocation of the issue"
+        }
+      },
+      "reversed": {
+        "general": "Declaration, confession, publicity",
+        "positions": {
+          "Situation": "Something previously contained is approaching open acknowledgment",
+          "Action": "Making a statement or bringing private information into the open",
+          "Outcome": "A matter becoming public or clarified through disclosure"
+        }
+      }
+    },
+    {
+      "id": 56,
+      "name": "Seven of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Seven of Swords",
+        "card": "Seven of Swords"
+      },
+      "upright": {
+        "general": "Design, attempted strategy, uncertainty, possible failure",
+        "positions": {
+          "Situation": "A plan or unconventional approach exists with unresolved risks",
+          "Action": "Employing a selective or indirect strategy whose feasibility remains uncertain",
+          "Outcome": "Partial attainment or complications if the underlying design does not hold"
+        }
+      },
+      "reversed": {
+        "general": "Counsel, instruction, indiscreet speech",
+        "positions": {
+          "Situation": "Advice or circulating information may shape an uncertain plan",
+          "Action": "Seeking or exchanging guidance, possibly with excessive disclosure",
+          "Outcome": "A revised understanding or unwanted consequences of unreliable communication"
+        }
+      }
+    },
+    {
+      "id": 57,
+      "name": "Eight of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Eight of Swords",
+        "card": "Eight of Swords"
+      },
+      "upright": {
+        "general": "Temporary constraint, criticism, frustrated power",
+        "positions": {
+          "Situation": "Options appear restricted by circumstances, criticism or limited visibility",
+          "Action": "Proceeding within constraints rather than with unrestricted control",
+          "Outcome": "Continued limitation or a temporary restriction requiring further resolution"
+        }
+      },
+      "reversed": {
+        "general": "Anxiety, opposition, unforeseen complications",
+        "positions": {
+          "Situation": "A restrictive matter is unsettled by additional or unexpected pressures",
+          "Action": "Attempting movement despite unclear obstacles or resistance",
+          "Outcome": "A change in the form of the constraint, with uncertainty not necessarily removed"
+        }
+      }
+    },
+    {
+      "id": 58,
+      "name": "Nine of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Nine of Swords",
+        "card": "Nine of Swords"
+      },
+      "upright": {
+        "general": "Distress, despair, disappointment, delay",
+        "positions": {
+          "Situation": "Worry or painful expectations weigh heavily on the matter",
+          "Action": "Proceeding while affected by distress or anticipation of disappointment",
+          "Outcome": "A result experienced through anxiety, delay or emotional difficulty"
+        }
+      },
+      "reversed": {
+        "general": "Suspicion, shame, doubt, fear with possible grounds",
+        "positions": {
+          "Situation": "Uncertainty is intensified by doubts about facts, responsibility or exposure",
+          "Action": "Acting under guardedness, shame or an unresolved concern",
+          "Outcome": "Continuing apprehension or a need to distinguish warranted concerns from uncertainty"
+        }
+      }
+    },
+    {
+      "id": 59,
+      "name": "Ten of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Ten of Swords",
+        "card": "Ten of Swords"
+      },
+      "upright": {
+        "general": "Affliction, collapse, painful ending",
+        "positions": {
+          "Situation": "A condition is severely depleted or associated with a decisive setback",
+          "Action": "Proceeding through an already difficult culmination or relinquishing a failed course",
+          "Outcome": "A painful conclusion or recognition that a former arrangement cannot continue unchanged"
+        }
+      },
+      "reversed": {
+        "general": "Temporary advantage, qualified recovery, transitory power",
+        "positions": {
+          "Situation": "A setback is giving way to a limited improvement or temporary advantage",
+          "Action": "Making use of an opening whose durability remains uncertain",
+          "Outcome": "A respite or gain that may not yet constitute lasting recovery"
+        }
+      }
+    },
+    {
+      "id": 60,
+      "name": "Page of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Page of Swords",
+        "card": "Page of Swords"
+      },
+      "upright": {
+        "general": "Vigilance, inquiry, scrutiny, oversight",
+        "positions": {
+          "Situation": "Close attention, examination or competing observations surround the matter",
+          "Action": "Investigating or monitoring a development with active curiosity",
+          "Outcome": "Information or scrutiny that makes a situation more visible"
+        }
+      },
+      "reversed": {
+        "general": "Intrusive scrutiny, unexpected developments, unpreparedness",
+        "positions": {
+          "Situation": "Observation is unreliable or a sudden event exposes gaps in readiness",
+          "Action": "Proceeding through suspicion, indiscretion or insufficient preparation",
+          "Outcome": "An unexpected issue or mistrust arising from the manner of inquiry"
+        }
+      }
+    },
+    {
+      "id": 61,
+      "name": "Knight of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Knight of Swords",
+        "card": "Knight of Swords"
+      },
+      "upright": {
+        "general": "Skill, bravery, opposition, rapid confrontation",
+        "positions": {
+          "Situation": "A fast-moving challenge or dispute requires decisive engagement",
+          "Action": "Confronting resistance directly with determination and intellectual force",
+          "Outcome": "A swift resolution or escalation of conflict depending on the opposition"
+        }
+      },
+      "reversed": {
+        "general": "Imprudence, incapacity, excess",
+        "positions": {
+          "Situation": "Urgency exceeds the available preparation or capacity",
+          "Action": "Rushing into a confrontation or applying more force than the matter supports",
+          "Outcome": "Complications arising from poorly measured or ineffective intervention"
+        }
+      }
+    },
+    {
+      "id": 62,
+      "name": "Queen of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Queen of Swords",
+        "card": "Queen of Swords"
+      },
+      "upright": {
+        "general": "Separation, sorrow, sober discernment",
+        "positions": {
+          "Situation": "Distance or prior hardship shapes a clear but guarded perspective",
+          "Action": "Making a detached assessment or defining boundaries shaped by experience",
+          "Outcome": "Greater separation, independent judgment or clarity gained through a difficult distinction"
+        }
+      },
+      "reversed": {
+        "general": "Prejudice, deceit, malice",
+        "positions": {
+          "Situation": "Existing hurt may be expressed through distorted or hostile judgments",
+          "Action": "Proceeding through a severe assessment influenced by resentment or unreliable appearances",
+          "Outcome": "Strained relations or a determination compromised by bias"
+        }
+      }
+    },
+    {
+      "id": 63,
+      "name": "King of Swords",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, King of Swords",
+        "card": "King of Swords"
+      },
+      "upright": {
+        "general": "Judgment, authority, intellectual command",
+        "positions": {
+          "Situation": "Formal standards or decisive intellectual authority govern the matter",
+          "Action": "Applying reason and established rules to make a determination",
+          "Outcome": "A defined decision or authoritative resolution"
+        }
+      },
+      "reversed": {
+        "general": "Cruelty, dishonesty, perverse authority",
+        "positions": {
+          "Situation": "Judgment or authority is exercised in a potentially abusive or unreliable manner",
+          "Action": "Applying rules or intellectual influence without fairness or restraint",
+          "Outcome": "A harsh or inequitable determination and its resulting tension"
+        }
+      }
+    },
+    {
+      "id": 64,
+      "name": "Ace of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Ace of Pentacles",
+        "card": "Ace of Pentacles"
+      },
+      "upright": {
+        "general": "Material well-being, prosperity, tangible opportunity",
+        "positions": {
+          "Situation": "Practical resources or a promising foundation for material development are present",
+          "Action": "Putting a concrete opportunity to use or beginning a materially grounded undertaking",
+          "Outcome": "A tangible benefit, resource or foundation for further development"
+        }
+      },
+      "reversed": {
+        "general": "Ambiguous wealth, adverse news, questionable benefit",
+        "positions": {
+          "Situation": "Material resources exist but their value or implications are uncertain",
+          "Action": "Committing resources to an opportunity whose actual benefit is unclear",
+          "Outcome": "A tangible gain with costs or complications, or an unfavorable material development"
+        }
+      }
+    },
+    {
+      "id": 65,
+      "name": "Two of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Two of Pentacles",
+        "card": "Two of Pentacles"
+      },
+      "upright": {
+        "general": "Varied demands, recreation, messages, agitation",
+        "positions": {
+          "Situation": "Practical obligations or communications fluctuate alongside opportunities for enjoyment",
+          "Action": "Coordinating multiple demands or adapting to changing practical conditions",
+          "Outcome": "A fluid arrangement that remains manageable or requires continued balancing"
+        }
+      },
+      "reversed": {
+        "general": "Forced enjoyment, written communication, formal exchange",
+        "positions": {
+          "Situation": "An appearance of ease may conceal pressure; documents or exchanges may be relevant",
+          "Action": "Maintaining appearances or proceeding through written or practical arrangements",
+          "Outcome": "A formalized exchange or an arrangement whose apparent ease remains strained"
+        }
+      }
+    },
+    {
+      "id": 66,
+      "name": "Three of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Three of Pentacles",
+        "card": "Three of Pentacles"
+      },
+      "upright": {
+        "general": "Skilled work, craft, recognition",
+        "positions": {
+          "Situation": "A matter is influenced by applied expertise or work worthy of recognition",
+          "Action": "Contributing a developed skill or engaging seriously in an undertaking",
+          "Outcome": "Recognition of workmanship or a concretely realized contribution"
+        }
+      },
+      "reversed": {
+        "general": "Mediocrity, weak workmanship, pettiness",
+        "positions": {
+          "Situation": "The quality or coordination of work falls short of expectations",
+          "Action": "Proceeding with insufficient skill, effort or attention to the standard of work",
+          "Outcome": "An uneven product or limited recognition due to shortcomings in execution"
+        }
+      }
+    },
+    {
+      "id": 67,
+      "name": "Four of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Four of Pentacles",
+        "card": "Four of Pentacles"
+      },
+      "upright": {
+        "general": "Retention, security of possessions, attachment",
+        "positions": {
+          "Situation": "The protection of existing resources or established holdings shapes the matter",
+          "Action": "Keeping control of a resource or preserving an existing arrangement",
+          "Outcome": "Material security or continued attachment to what is already established"
+        }
+      },
+      "reversed": {
+        "general": "Delay, suspense, opposition",
+        "positions": {
+          "Situation": "Attempts to retain or secure resources face resistance or uncertainty",
+          "Action": "Proceeding cautiously while access to resources is contested or delayed",
+          "Outcome": "A postponed settlement or unresolved question of control"
+        }
+      }
+    },
+    {
+      "id": 68,
+      "name": "Five of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Five of Pentacles",
+        "card": "Five of Pentacles"
+      },
+      "upright": {
+        "general": "Material hardship, exclusion, affinity as a variant",
+        "positions": {
+          "Situation": "A strain on resources or security may coexist with a shared bond",
+          "Action": "Proceeding under limited material conditions or relying on companionship through hardship",
+          "Outcome": "Continuing resource pressure or a more visible dependence on mutual support"
+        }
+      },
+      "reversed": {
+        "general": "Disorder, discord, waste",
+        "positions": {
+          "Situation": "Material difficulty is compounded by disorganization or conflicting priorities",
+          "Action": "Acting amid instability or spending resources without adequate coordination",
+          "Outcome": "Further disorder or weakened security unless underlying circumstances change"
+        }
+      }
+    },
+    {
+      "id": 69,
+      "name": "Six of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Six of Pentacles",
+        "card": "Six of Pentacles"
+      },
+      "upright": {
+        "general": "Generosity, exchange, assistance, present prosperity",
+        "positions": {
+          "Situation": "Resources or assistance are being distributed in an unequal but potentially supportive setting",
+          "Action": "Giving, receiving or administering practical support",
+          "Outcome": "Material relief or an exchange that alters the balance of resources"
+        }
+      },
+      "reversed": {
+        "general": "Covetousness, jealousy, illusion",
+        "positions": {
+          "Situation": "Expectations of support may be influenced by envy or misleading incentives",
+          "Action": "Engaging in an exchange driven by disproportionate desire or uncertain terms",
+          "Outcome": "An imbalanced distribution or dissatisfaction with what is exchanged"
+        }
+      }
+    },
+    {
+      "id": 70,
+      "name": "Seven of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Seven of Pentacles",
+        "card": "Seven of Pentacles"
+      },
+      "upright": {
+        "general": "Investment, practical evaluation, exchange, divergent readings",
+        "positions": {
+          "Situation": "An undertaking involving resources and effort is at a point of assessment",
+          "Action": "Evaluating or committing practical resources while results remain uncertain",
+          "Outcome": "An eventual material return or a clearer understanding of the undertaking's value"
+        }
+      },
+      "reversed": {
+        "general": "Anxiety over lending, impatience",
+        "positions": {
+          "Situation": "A proposed commitment of resources raises concerns about its return",
+          "Action": "Proceeding with an investment or exchange despite unsettled practical expectations",
+          "Outcome": "A delayed or uncertain return and continued concern about resources"
+        }
+      }
+    },
+    {
+      "id": 71,
+      "name": "Eight of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Eight of Pentacles",
+        "card": "Eight of Pentacles"
+      },
+      "upright": {
+        "general": "Workmanship, skill development, employment",
+        "positions": {
+          "Situation": "A process of learning, preparation or sustained work is central",
+          "Action": "Applying effort methodically and cultivating a practical skill",
+          "Outcome": "Improved capability, a completed piece of work or progress toward competence"
+        }
+      },
+      "reversed": {
+        "general": "Frustrated ambition, exploitation, skill misdirected",
+        "positions": {
+          "Situation": "Work is complicated by misplaced ambition or questionable incentives",
+          "Action": "Applying skill toward an aim that may not reward or justify the effort",
+          "Outcome": "Effort without proportionate fulfillment or results compromised by its purpose"
+        }
+      }
+    },
+    {
+      "id": 72,
+      "name": "Nine of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Nine of Pentacles",
+        "card": "Nine of Pentacles"
+      },
+      "upright": {
+        "general": "Prudence, security, achievement, discernment",
+        "positions": {
+          "Situation": "An established degree of material independence or comfort informs the matter",
+          "Action": "Exercising judgment to sustain or develop an existing accomplishment",
+          "Outcome": "Greater self-sufficiency, security or enjoyment of earned resources"
+        }
+      },
+      "reversed": {
+        "general": "Bad faith, deceptive appearances, unsuccessful projects",
+        "positions": {
+          "Situation": "Apparent security may rest on unreliable premises or a fragile undertaking",
+          "Action": "Committing to a plan whose practical or ethical foundations are uncertain",
+          "Outcome": "An unfulfilled project or loss of confidence in the apparent achievement"
+        }
+      }
+    },
+    {
+      "id": 73,
+      "name": "Ten of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Ten of Pentacles",
+        "card": "Ten of Pentacles"
+      },
+      "upright": {
+        "general": "Family resources, continuity, heritage, accumulated gain",
+        "positions": {
+          "Situation": "An established household, institution or shared store of resources shapes the matter",
+          "Action": "Participating in or managing an arrangement with lasting practical implications",
+          "Outcome": "Continuity, accumulated security or a contribution to an enduring structure"
+        }
+      },
+      "reversed": {
+        "general": "Chance, loss, risky ventures; gifts as a variant",
+        "positions": {
+          "Situation": "An established resource base is exposed to uncertainty or unexpected transfers",
+          "Action": "Taking a material risk or changing the distribution of shared resources",
+          "Outcome": "An uncertain alteration in long-term security, possibly involving loss or a transfer"
+        }
+      }
+    },
+    {
+      "id": 74,
+      "name": "Page of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Page of Pentacles",
+        "card": "Page of Pentacles"
+      },
+      "upright": {
+        "general": "Study, application, practical messages, management",
+        "positions": {
+          "Situation": "A tangible opportunity to learn or develop competence is emerging",
+          "Action": "Applying attention to study, planning or a preliminary practical undertaking",
+          "Outcome": "New knowledge, practical news or the beginning of a useful skill"
+        }
+      },
+      "reversed": {
+        "general": "Waste, luxury, unfavorable news",
+        "positions": {
+          "Situation": "A developing opportunity is complicated by distraction or misallocated resources",
+          "Action": "Proceeding without sufficient application or focusing on consumption over development",
+          "Outcome": "Limited learning or an opportunity weakened by neglected resources"
+        }
+      }
+    },
+    {
+      "id": 75,
+      "name": "Knight of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Knight of Pentacles",
+        "card": "Knight of Pentacles"
+      },
+      "upright": {
+        "general": "Responsibility, utility, conscientious persistence",
+        "positions": {
+          "Situation": "Steady effort and reliable practical commitments determine the pace",
+          "Action": "Carrying out an undertaking deliberately and with sustained responsibility",
+          "Outcome": "A dependable practical result through consistent, unhurried effort"
+        }
+      },
+      "reversed": {
+        "general": "Inertia, discouragement, carelessness",
+        "positions": {
+          "Situation": "An undertaking is stalled or lacks the energy to sustain routine effort",
+          "Action": "Continuing mechanically or neglecting the responsibilities needed for progress",
+          "Outcome": "Stagnation, an unfinished obligation or limited material advancement"
+        }
+      }
+    },
+    {
+      "id": 76,
+      "name": "Queen of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, Queen of Pentacles",
+        "card": "Queen of Pentacles"
+      },
+      "upright": {
+        "general": "Generosity, security, material stewardship",
+        "positions": {
+          "Situation": "A supportive environment or access to practical resources is influential",
+          "Action": "Managing resources with attentive and generous care",
+          "Outcome": "Greater comfort, security or practical support"
+        }
+      },
+      "reversed": {
+        "general": "Mistrust, apprehension, suspended security",
+        "positions": {
+          "Situation": "Confidence in practical support or material stability is unsettled",
+          "Action": "Proceeding guardedly or managing resources under conditions of uncertainty",
+          "Outcome": "A qualified sense of security or unresolved concern about practical support"
+        }
+      }
+    },
+    {
+      "id": 77,
+      "name": "King of Pentacles",
+      "historicalSource": {
+        "source": "waite",
+        "section": "§2, King of Pentacles",
+        "card": "King of Pentacles"
+      },
+      "upright": {
+        "general": "Practical competence, enterprise, achievement",
+        "positions": {
+          "Situation": "A capable material or organizational influence shapes the matter",
+          "Action": "Applying established practical judgment and managing resources toward a concrete goal",
+          "Outcome": "Material accomplishment or a sustainably managed undertaking"
+        }
+      },
+      "reversed": {
+        "general": "Corruption, weakness, misuse of resources, peril",
+        "positions": {
+          "Situation": "Material authority or competence is undermined by unreliable stewardship",
+          "Action": "Exercising practical influence without sufficient integrity or sound judgment",
+          "Outcome": "A result weakened by resource mismanagement or an unstable material foundation"
+        }
+      }
+    }
+  ]
+}

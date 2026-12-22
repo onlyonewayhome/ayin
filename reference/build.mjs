@@ -1,0 +1,21 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {cards} from '../public/oracle.mjs';
+const rows=readFileSync(new URL('entries.txt',import.meta.url),'utf8').trim().split('\n').filter(x=>x&&!x.startsWith('#')).map(l=>l.split('|'));
+assert.equal(rows.length,78);
+const positions=['Situation','Action','Outcome'];
+const waite='https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3';
+const data={version:'ayin-reference-1.0-draft',description:'Static editorial adaptations of selected historical RWS themes. Not direct quotations, personalized interpretations, predictions, or a universal consensus.',sources:{waite:{title:'A. E. Waite — The Pictorial Key to the Tarot, Part III',url:waite,role:'Primary historical source; selected themes paraphrased from sections 2–4. Original text is public domain in the United States.'},bunning:{title:'Joan Bunning — Learning the Tarot, Lesson 11',url:'https://learntarot.com/less11.htm',role:'Contextual method: distinguish card meaning from spread position and question.'},greer:{title:'Mary K. Greer — The Complete Book of Tarot Reversals',url:'https://www.llewellyn.com/product.php?ean=9781567182859',role:'Further reading on multiple reversal methods; publisher description consulted, not a card-by-card source.'},pollack:{title:'Rachel Pollack — Seventy-Eight Degrees of Wisdom',url:'https://redwheelweiser.com/book/seventy-eight-degrees-of-wisdom-9781578636655/',role:'Further reading; not a card-by-card source for this dataset.'}},positions:{Situation:'Underlying circumstances',Action:'Symbolic nature of proceeding with the contemplated action, not advice',Outcome:'Potential symbolic implications of proceeding, not a prediction'},cards:rows.map((row,id)=>{
+ assert.equal(row.length,9);assert.equal(row[0],cards[id].name);
+ const section=id<22?'§3, Major Arcana':id===37?'§2, Two of Cups (upright); §4, additional reversed meaning':'§2, '+row[0];
+ const cite={source:'waite',section,card:id===8?'Fortitude (Strength VIII)':id===20?'The Last Judgment (Judgement XX)':row[0]};
+ const orientation=(offset)=>({general:row[offset],positions:Object.fromEntries(positions.map((p,i)=>[p,row[offset+i+1]]))});
+ const entry={id,name:row[0],historicalSource:cite,upright:orientation(1),reversed:orientation(5)};
+ if(id===37)entry.reversalNote='Waite gives no distinct reversal in §2; §4 lists passion. The reciprocity theme is an editorial contextual extension, not an explicit historical reversed meaning.';
+ if(id===0)entry.note='The beginning and exploration theme is an editorial reading of the imagery; Waite’s divinatory list emphasizes folly and excess.';
+ if(id===25)entry.reversalNote='Waite retains the upright prosperity theme in reverse.';
+ if(id===24||id===43)entry.reversalNote='Waite gives the reversed card a potentially favorable meaning, unlike many later reversal systems.';
+ return entry;
+})};
+writeFileSync(new URL('../public/reference.json',import.meta.url),JSON.stringify(data,null,2)+'\n');
+console.log(`Generated ${data.cards.length*2*3} contextual entries.`);
