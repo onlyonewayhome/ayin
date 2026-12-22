@@ -48,6 +48,13 @@ textarea, input:not([type=radio]):not([type=checkbox]), select { background: #ff
 :is(a, button, summary, input, textarea, select):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .notice { background: #f8e5db; border-color: #b48274; color: #752e23; }
 .protocol-grid article { border-top: 2px solid var(--gold); }
+.protocol > p, .protocol details p, .protocol-math { max-width: 72ch; }
+.protocol > h3 { margin-top: 1.5em; }
+.protocol strong, .protocol code { color: var(--text); }
+.protocol-math { padding-left: 1.5em; }
+.protocol-math li { margin-top: .85em; }
+.protocol-math li::marker { color: var(--gold); font-weight: 600; }
+.protocol code { overflow-wrap: anywhere; }
 pre { background: var(--soft); }
 .card-dialog { background: var(--panel); border: 3px double var(--gold); border-radius: 2px; }
 .card-dialog::backdrop { background: #14202bce; }

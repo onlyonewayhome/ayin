@@ -77,20 +77,77 @@ cloud-assisted spelling if that matters to you.
 
 ## Exact encoding protocol
 
-Input 128 hexadecimal characters (whitespace ignored), interpreted as an
-unsigned, big-endian 512-bit integer N. Let O=2^78, F=78!, M=F*O, B=2^512,
-L=floor(B/M)*M. Reject N >= L. Otherwise D=N mod M, P=floor(D/O), R=D mod O.
+With `ayin-rws-1.0`, the same accepted number always produces the same card
+order and orientations. Neither the question nor the reference library affects
+the draw. Ayin reveals only the first three cards, in order: **Situation**,
+**Action**, **Outcome**. It does not interpret or score the reading.
 
-In deck position i from 0 to 77: divide P by (77-i)! to choose the zero-based
-index of the next remaining card, remove that card, and replace P with the
-remainder. Orientation is bit i of R, least-significant bit first (0 upright,
-1 reversed). This makes each complete deck configuration equally likely if
-the 512 input bits are uniform.
+**To replay a draw**, copy the **Hex** value from the quantum record or the
+`quantumHex` value from the JSON export. Start a new reading, set your intention,
+paste the value into the hexadecimal field and choose **Decode the deck**.
+You do not need the original question or an API key.
 
-Canonical order: Major Arcana 0–21, Strength VIII and Justice XI; then Wands,
-Cups, Swords, Pentacles, each Ace through Ten, Page, Knight, Queen, King.
-Show only the first three cards: Situation, Action, Outcome, with name and
-orientation. No automated interpretation, yes/no scoring, or evaluation is performed. The reference is a separate, optional lookup; it can never affect selection.
+### How the decoder works
+
+Use exact integer arithmetic throughout. `floor` rounds down, `mod` returns
+the remainder, `^` denotes exponentiation and `!` denotes factorial.
+
+1. **Read the input.** Remove whitespace. Require exactly 128 hexadecimal
+   digits, including leading zeros. Interpret them as an unsigned, big-endian
+   512-bit integer `N`.
+2. **Count the possible decks.** There are `78!` card orders. Each order has
+   `O = 2^78` possible patterns of upright and reversed cards. This gives
+   `M = 78! × O` complete deck configurations.
+3. **Reject the leftover range.** Set `L = floor(2^512 / M) × M`. If `N ≥ L`,
+   discard the input and obtain a fresh value. Otherwise, the configuration
+   rank is `D = N mod M`. The accepted range contains a whole number of blocks
+   of size `M`, so each configuration is equally likely if the input is uniform.
+4. **Separate order from orientation.** The permutation rank is
+   `P = floor(D / O)`. The orientation mask is `R = D mod O`.
+5. **Build the deck.** Start with the ordered list below. For each position
+   `i` from 0 through 77, divide `P` by `(77 − i)!`. Use the integer quotient
+   as a zero-based index into the remaining list. Remove the selected card,
+   place it at position `i` and replace `P` with the remainder.
+6. **Orient each card.** Bit `i` of `R` sets the orientation at position `i`:
+   `0` means upright and `1` means reversed. Read the exported 78-bit
+   `orientationMask` from right to left, starting with the first card.
+
+**Starting order:** Major Arcana 0–21 (Strength VIII, Justice XI), then
+Wands, Cups, Swords and Pentacles. Each suit runs from Ace through Ten,
+then Page, Knight, Queen and King.
+
+**Check the result:** 128 zeros produce the starting order with every card
+upright. Change only the last digit to `1` and only The Fool is reversed.
+These examples are test inputs, not fresh random draws.
+
+### Why the draw is fair
+
+**Each specific three-card spread, including order and orientations, has
+probability 1 in 3,651,648.** This assumes that every 512-bit input is equally
+likely, retries use fresh independent inputs and the first accepted draw is
+kept. Randomness alone does not imply uniformity.
+
+1. **Every configuration rank has the same number of inputs.** Let
+   `q = floor(2^512 / M) = 3,917,486,188,113,163`. The accepted range is
+   `0 ≤ N < q × M`. For every rank `D` from `0` to `M − 1`, exactly `q`
+   inputs produce it: `D`, `D + M`, …, `D + (q − 1) × M`. Each rank therefore
+   has probability `q / (q × M) = 1 / M` given acceptance. Retrying a rejected
+   input independently leaves that distribution unchanged.
+2. **Each rank describes exactly one distinct deck.** Division by `2^78`
+   pairs each order rank with every 78-bit orientation mask exactly once.
+   With `k` cards left, the `k!` order ranks split into `k` equal blocks of
+   `(k − 1)!` ranks. Each block chooses a different next card. Within that
+   block, the remainder runs through every possible rank for the remaining
+   cards. Repeating down to the last card gives each permutation exactly once.
+   Each mask likewise gives one distinct set of orientations.
+3. **Every spread has the same number of completions.** Fix any three distinct
+   cards in order and their orientations. The other 75 cards can appear in
+   `75!` orders with `2^75` orientation patterns. The probability is therefore
+   `(75! × 2^75) / (78! × 2^78) = 1 / (78 × 77 × 76 × 8)`.
+
+This counting argument proves the distribution of the specified algorithm.
+The tests below check the implementation against it. Neither the proof nor
+the tests certify the source of a particular input or rule out selective redraws.
 
 ## Traditional reference library
 
@@ -132,11 +189,24 @@ From the extracted root with Node.js installed:
 node test.mjs
 ```
 
-The test runner uses built-in Node modules only. It independently inverts
-the decoder, checks canonical order, all 78 single-bit orientations, boundary
-rejections and 1,000 systematically spaced values, and validates presence,
-format and uniqueness of the 78 card files, and all 468 contextual lookups. The fixtures are synthetic and
-not genuine ANU randomness.
+The tests use built-in Node modules and deterministic inputs, not live ANU data.
+They check the exact counts above, rejection boundaries, all 78 orientation
+bits and 1,083 inverse-rank round trips. They also probe both ends of all
+3,081 next-card choice ranges with a fixed starting prefix, compare identical
+offsets in the first, middle and last accepted blocks, and check one third
+card for each of the 6,006 ordered opening pairs. The suite also validates
+the 78 artwork files and 468 contextual lookups.
+
+For a slower check of **every ordered triple of distinct cards**, run:
+
+```sh
+node test.mjs --all-triples
+```
+
+This independently lists all 456,456 triples and checks one representative
+input per triple against the production decoder. It cycles through the eight
+orientation patterns across triples. It does not enumerate every orientation
+for each triple, every possible remaining deck or every 512-bit input.
 
 You can also verify file checksums with `sha256sum -c SHA256SUMS` on Linux
 or `shasum -a 256 -c SHA256SUMS` on macOS.
