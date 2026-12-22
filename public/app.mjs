@@ -116,8 +116,9 @@ function renderSpread(){
   back.setAttribute('aria-hidden','true');front.setAttribute('aria-hidden','true');
   const ornaments=el('span',undefined,'back-frame');
   for(const corner of ['tl','tr','bl','br']) ornaments.append(el('span','✦','back-corner '+corner));
-  const medallion=el('span',undefined,'back-medallion');medallion.append(el('span','✳','back-star'));
-  back.append(ornaments,el('span','AYIN','back-wordmark'),medallion,el('span','אין','back-hebrew'));
+  const medallion=el('span',undefined,'back-medallion');const aleph=el('span','א','back-aleph');aleph.setAttribute('lang','he');aleph.setAttribute('dir','rtl');medallion.append(aleph);
+  const hebrew=el('span','אין','back-hebrew');hebrew.setAttribute('lang','he');hebrew.setAttribute('dir','rtl');
+  back.append(ornaments,el('span','AYIN','back-wordmark'),medallion,hebrew);
   inner.append(back,front);button.append(inner);
   const caption=el('div',undefined,'card-caption'),name=el('span','Tap to reveal','card-title'),orientation=el('span','','card-orientation');
   const meaningButton=el('button','View traditional meaning','meaning-button');meaningButton.type='button';meaningButton.hidden=true;meaningButton.onclick=()=>showMeaning(card,i);
