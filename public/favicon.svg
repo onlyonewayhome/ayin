@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Ayin — אין</title>
+  <rect width="64" height="64" rx="14" fill="#202e3b"/>
+  <!-- אין, drawn right to left as alef, yod, final nun. -->
+  <g fill="#f1ce8a">
+    <path d="M32 18H40L48 28Q51 25 49 18H56Q57 27 51 31L58 40H50L40 29Q37 32 39 40H32Q31 31 37 26Z"/>
+    <path d="M20 18H28V26Q28 31 22 32V24H20Z"/>
+    <path d="M6 18H16V50L10 52V24H6Z"/>
+  </g>
+</svg>
